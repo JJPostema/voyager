@@ -10,3 +10,6 @@ for (int f = 0; f < 4; ++f) {
 `
 
 To build, simply run `make clean && make` and run the executable `./voyager`. The reconstructed image is saved in `final.jpg`.
+
+## Source
+[1] Recent Advances in Coding Theory for Near Error-Free Communications. K.M. Cheung et al. 1991.
